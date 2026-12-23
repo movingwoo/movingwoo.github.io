@@ -3,6 +3,13 @@
 [
   
     {
+      "title": "Github 러너 오류",
+      "url": "/server/2026/12/23/Github-Runner-Error.html",
+      "date": "2026-12-23",
+      "categories": ["Server/"]
+    },
+  
+    {
       "title": "Ruby CVE 취약점 업데이트",
       "url": "/server/2026/11/25/Vulnerability-Update.html",
       "date": "2026-11-25",

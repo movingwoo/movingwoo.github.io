@@ -670,4 +670,10 @@ var store = [{
         "tags": ["SERVER","CVE","VULNERABILITY","RUBY"],
         "url": "/server/2026/11/25/Vulnerability-Update.html",
         "teaser": null
+      },{
+        "title": "Github 러너 오류",
+        "excerpt":"깃헙이 아파요 정말로 굉장히 바쁜 나날을 살고 있다가 오랜만에 깃헙 잔디심기에 돌입했다. 그러던 어느날 아침 메일로 깃헙 오류가 날아오기 시작한다. 정말 테스트 오류가 난거라면 차라리 다행인데 여러 레포에서 일괄 서버에러가 발생한다. 공통점이 있다면 macos 테스트에서 발생했다. 필수 검사가 실패하니 머지도 불가능한 상황. 이게 무슨일이람? 분석 1. github status 문제가 github에...","categories": ["Server/"],
+        "tags": ["SERVER","GITHUB","MAC"],
+        "url": "/server/2026/12/23/Github-Runner-Error.html",
+        "teaser": null
       }]
